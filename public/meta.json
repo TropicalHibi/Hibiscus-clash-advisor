@@ -1,166 +1,166 @@
 {
-  "generatedAt": "2026-12-29T18:43:50.519Z",
+  "generatedAt": "2026-12-30T18:23:51.616Z",
   "windowDays": 14,
   "halfLifeDays": 5,
-  "attacks": 114088,
-  "players": 2170,
+  "attacks": 113509,
+  "players": 2204,
   "units": {
     "4000000": {
       "name": "Barbarian",
-      "usage": 0.0879,
-      "threeStarRate": 0.5963,
+      "usage": 0.088,
+      "threeStarRate": 0.5878,
       "kind": "troop",
       "avgQty": 1.74,
       "armyShare": 0.0005
     },
     "4000001": {
       "name": "Archer",
-      "usage": 0.7349,
-      "threeStarRate": 0.4856,
+      "usage": 0.7282,
+      "threeStarRate": 0.4876,
       "kind": "troop",
-      "avgQty": 2.92,
+      "avgQty": 2.94,
       "armyShare": 0.008
     },
     "4000002": {
       "name": "Goblin",
-      "usage": 0.0579,
-      "threeStarRate": 0.5198,
+      "usage": 0.0594,
+      "threeStarRate": 0.518,
       "kind": "troop",
       "avgQty": 1.08,
       "armyShare": 0.0002
     },
     "4000003": {
       "name": "Giant",
-      "usage": 0.0077,
-      "threeStarRate": 0.4816,
+      "usage": 0.0071,
+      "threeStarRate": 0.467,
       "kind": "troop",
-      "avgQty": 1.33,
+      "avgQty": 1.32,
       "armyShare": 0.0002
     },
     "4000004": {
       "name": "Wall Breaker",
-      "usage": 0.053,
-      "threeStarRate": 0.4438,
+      "usage": 0.0531,
+      "threeStarRate": 0.453,
       "kind": "troop",
-      "avgQty": 3.59,
+      "avgQty": 3.55,
       "armyShare": 0.0011
     },
     "4000005": {
       "name": "Balloon",
-      "usage": 0.3112,
-      "threeStarRate": 0.4765,
+      "usage": 0.3029,
+      "threeStarRate": 0.4754,
       "kind": "troop",
-      "avgQty": 1.47,
-      "armyShare": 0.0099
+      "avgQty": 1.46,
+      "armyShare": 0.0096
     },
     "4000006": {
       "name": "Wizard",
-      "usage": 0.141,
-      "threeStarRate": 0.4912,
+      "usage": 0.1374,
+      "threeStarRate": 0.4938,
       "kind": "troop",
-      "avgQty": 1.24,
-      "armyShare": 0.0033
+      "avgQty": 1.23,
+      "armyShare": 0.0032
     },
     "4000007": {
       "name": "Healer",
-      "usage": 0.1343,
-      "threeStarRate": 0.4166,
+      "usage": 0.1286,
+      "threeStarRate": 0.425,
       "kind": "troop",
       "avgQty": 5.22,
-      "armyShare": 0.0288
+      "armyShare": 0.0276
     },
     "4000008": {
       "name": "Dragon",
-      "usage": 0.0053,
-      "threeStarRate": 0.3004,
+      "usage": 0.0048,
+      "threeStarRate": 0.2932,
       "kind": "troop",
-      "avgQty": 5.44,
-      "armyShare": 0.0017
+      "avgQty": 5.47,
+      "armyShare": 0.0015
     },
     "4000009": {
       "name": "P.E.K.K.A",
-      "usage": 0.0062,
-      "threeStarRate": 0.4526,
+      "usage": 0.006,
+      "threeStarRate": 0.4727,
       "kind": "troop",
-      "avgQty": 1.95,
-      "armyShare": 0.0011
+      "avgQty": 1.82,
+      "armyShare": 0.001
     },
     "4000010": {
       "name": "Minion",
-      "usage": 0.37,
-      "threeStarRate": 0.4949,
+      "usage": 0.365,
+      "threeStarRate": 0.4985,
       "kind": "troop",
-      "avgQty": 1.91,
-      "armyShare": 0.0047
+      "avgQty": 1.89,
+      "armyShare": 0.0046
     },
     "4000011": {
       "name": "Hog Rider",
-      "usage": 0.011,
-      "threeStarRate": 0.5582,
+      "usage": 0.0113,
+      "threeStarRate": 0.5442,
       "kind": "troop",
-      "avgQty": 1.16,
+      "avgQty": 1.19,
       "armyShare": 0.0002
     },
     "4000012": {
       "name": "Valkyrie",
-      "usage": 0.2567,
-      "threeStarRate": 0.5288,
+      "usage": 0.2558,
+      "threeStarRate": 0.5267,
       "kind": "troop",
-      "avgQty": 1.11,
-      "armyShare": 0.008
+      "avgQty": 1.15,
+      "armyShare": 0.0081
     },
     "4000013": {
       "name": "Golem",
-      "usage": 0.0006,
-      "threeStarRate": 0.2035,
+      "usage": 0.0005,
+      "threeStarRate": 0.2092,
       "kind": "troop",
       "avgQty": 1.01,
-      "armyShare": 0.0001
+      "armyShare": 0
     },
     "4000015": {
       "name": "Witch",
-      "usage": 0.0019,
-      "threeStarRate": 0.2848,
+      "usage": 0.0018,
+      "threeStarRate": 0.2648,
       "kind": "troop",
-      "avgQty": 1.18,
+      "avgQty": 1.14,
       "armyShare": 0.0001
     },
     "4000017": {
       "name": "Lava Hound",
       "usage": 0.0001,
-      "threeStarRate": 0.3869,
+      "threeStarRate": 0.4775,
       "kind": "troop",
       "avgQty": 1,
       "armyShare": 0
     },
     "4000022": {
       "name": "Bowler",
-      "usage": 0.0005,
-      "threeStarRate": 0.2364,
+      "usage": 0.0004,
+      "threeStarRate": 0.1858,
       "kind": "troop",
       "avgQty": 1,
       "armyShare": 0
     },
     "4000023": {
       "name": "Baby Dragon",
-      "usage": 0.3822,
-      "threeStarRate": 0.509,
+      "usage": 0.3735,
+      "threeStarRate": 0.511,
       "kind": "troop",
       "avgQty": 1.07,
-      "armyShare": 0.0157
+      "armyShare": 0.0152
     },
     "4000024": {
       "name": "Miner",
-      "usage": 0.0021,
-      "threeStarRate": 0.4332,
+      "usage": 0.0022,
+      "threeStarRate": 0.4045,
       "kind": "troop",
-      "avgQty": 1.51,
+      "avgQty": 1.42,
       "armyShare": 0.0001
     },
     "4000026": {
       "name": "Super Barbarian",
-      "usage": 0.0112,
-      "threeStarRate": 0.5002,
+      "usage": 0.0116,
+      "threeStarRate": 0.4932,
       "kind": "superTroop",
       "avgQty": 2.26,
       "armyShare": 0.0006,
@@ -168,11 +168,11 @@
     },
     "4000028": {
       "name": "Super Wall Breaker",
-      "usage": 0.4303,
-      "threeStarRate": 0.4334,
+      "usage": 0.4204,
+      "threeStarRate": 0.4316,
       "kind": "superTroop",
       "avgQty": 1.68,
-      "armyShare": 0.0281,
+      "armyShare": 0.0275,
       "baseId": 4000004
     },
     "4000029": {
@@ -192,53 +192,53 @@
     },
     "4000053": {
       "name": "Yeti",
-      "usage": 0.0549,
-      "threeStarRate": 0.4238,
+      "usage": 0.0543,
+      "threeStarRate": 0.4318,
       "kind": "troop",
-      "avgQty": 1.09,
-      "armyShare": 0.0032
+      "avgQty": 1.08,
+      "armyShare": 0.0031
     },
     "4000055": {
       "name": "Sneaky Goblin",
-      "usage": 0.0892,
-      "threeStarRate": 0.4901,
+      "usage": 0.0965,
+      "threeStarRate": 0.4937,
       "kind": "superTroop",
-      "avgQty": 1.68,
-      "armyShare": 0.0021,
+      "avgQty": 1.65,
+      "armyShare": 0.0023,
       "baseId": 4000002
     },
     "4000056": {
       "name": "Super Miner",
-      "usage": 0.0003,
-      "threeStarRate": 0.7499,
+      "usage": 0.0007,
+      "threeStarRate": 0.5696,
       "kind": "superTroop",
-      "avgQty": 2,
+      "avgQty": 1.58,
       "armyShare": 0.0001,
       "baseId": 4000024
     },
     "4000057": {
       "name": "Rocket Balloon",
-      "usage": 0.1043,
-      "threeStarRate": 0.4821,
+      "usage": 0.1056,
+      "threeStarRate": 0.4851,
       "kind": "superTroop",
-      "avgQty": 6.27,
-      "armyShare": 0.0163,
+      "avgQty": 6.23,
+      "armyShare": 0.0164,
       "baseId": 4000005
     },
     "4000058": {
       "name": "Ice Golem",
-      "usage": 0.6511,
-      "threeStarRate": 0.4465,
+      "usage": 0.6525,
+      "threeStarRate": 0.4456,
       "kind": "troop",
-      "avgQty": 1.24,
-      "armyShare": 0.0561
+      "avgQty": 1.23,
+      "armyShare": 0.0562
     },
     "4000059": {
       "name": "Electro Dragon",
       "usage": 0.0049,
-      "threeStarRate": 0.3973,
+      "threeStarRate": 0.4212,
       "kind": "troop",
-      "avgQty": 6.45,
+      "avgQty": 6.54,
       "armyShare": 0.0027
     },
     "4000062": {
@@ -249,408 +249,417 @@
     },
     "4000063": {
       "name": "Inferno Dragon",
-      "usage": 0.2534,
-      "threeStarRate": 0.5734,
+      "usage": 0.251,
+      "threeStarRate": 0.5772,
       "kind": "superTroop",
-      "avgQty": 3.02,
-      "armyShare": 0.0328,
+      "avgQty": 3.03,
+      "armyShare": 0.0325,
       "baseId": 4000023
+    },
+    "4000064": {
+      "name": "Super Valkyrie",
+      "usage": 0.0002,
+      "threeStarRate": 0.1997,
+      "kind": "superTroop",
+      "avgQty": 1,
+      "armyShare": 0,
+      "baseId": 4000012
     },
     "4000065": {
       "name": "Dragon Rider",
-      "usage": 0.0042,
-      "threeStarRate": 0.2543,
+      "usage": 0.0038,
+      "threeStarRate": 0.2453,
       "kind": "troop",
-      "avgQty": 5.4,
-      "armyShare": 0.0016
+      "avgQty": 5.35,
+      "armyShare": 0.0014
     },
     "4000066": {
       "name": "Super Witch",
-      "usage": 0.0001,
-      "threeStarRate": 0.1163,
+      "usage": 0.0004,
+      "threeStarRate": 0.0675,
       "kind": "superTroop",
-      "avgQty": 2.65,
-      "armyShare": 0,
+      "avgQty": 4.06,
+      "armyShare": 0.0002,
       "baseId": 4000015
     },
     "4000075": {
       "name": "Siege Barracks",
-      "usage": 0.1295,
-      "threeStarRate": 0.4055,
+      "usage": 0.1288,
+      "threeStarRate": 0.4064,
       "kind": "siege"
     },
     "4000076": {
       "name": "Ice Hound",
-      "usage": 0.26,
-      "threeStarRate": 0.5689,
+      "usage": 0.2568,
+      "threeStarRate": 0.5739,
       "kind": "superTroop",
-      "avgQty": 1.2,
-      "armyShare": 0.0355,
+      "avgQty": 1.19,
+      "armyShare": 0.0348,
       "baseId": 4000017
     },
     "4000080": {
       "name": "Super Bowler",
-      "usage": 0.0492,
-      "threeStarRate": 0.2803,
+      "usage": 0.0438,
+      "threeStarRate": 0.2796,
       "kind": "superTroop",
-      "avgQty": 5.33,
-      "armyShare": 0.0225,
+      "avgQty": 5.34,
+      "armyShare": 0.0201,
       "baseId": 4000022
     },
     "4000082": {
       "name": "Headhunter",
-      "usage": 0.199,
-      "threeStarRate": 0.4468,
+      "usage": 0.1945,
+      "threeStarRate": 0.4522,
       "kind": "troop",
-      "avgQty": 1.52,
-      "armyShare": 0.0061
+      "avgQty": 1.53,
+      "armyShare": 0.006
     },
     "4000084": {
       "name": "Super Minion",
-      "usage": 0.0506,
-      "threeStarRate": 0.458,
+      "usage": 0.0507,
+      "threeStarRate": 0.4637,
       "kind": "superTroop",
-      "avgQty": 3.21,
-      "armyShare": 0.0057,
+      "avgQty": 3.16,
+      "armyShare": 0.0056,
       "baseId": 4000010
     },
     "4000087": {
       "name": "Log Launcher",
-      "usage": 0.0272,
-      "threeStarRate": 0.4462,
+      "usage": 0.0281,
+      "threeStarRate": 0.4424,
       "kind": "siege"
     },
     "4000091": {
       "name": "Flame Flinger",
-      "usage": 0.054,
-      "threeStarRate": 0.4754,
+      "usage": 0.0541,
+      "threeStarRate": 0.4781,
       "kind": "siege"
     },
     "4000092": {
       "name": "Battle Drill",
-      "usage": 0.0017,
-      "threeStarRate": 0.3845,
+      "usage": 0.0021,
+      "threeStarRate": 0.4334,
       "kind": "siege"
     },
     "4000095": {
       "name": "Electro Titan",
-      "usage": 0.0097,
-      "threeStarRate": 0.2576,
+      "usage": 0.008,
+      "threeStarRate": 0.2509,
       "kind": "troop",
       "avgQty": 1.87,
-      "armyShare": 0.0017
+      "armyShare": 0.0014
     },
     "4000097": {
       "name": "Apprentice Warden",
-      "usage": 0.4817,
-      "threeStarRate": 0.4347,
+      "usage": 0.4845,
+      "threeStarRate": 0.4343,
       "kind": "troop",
       "avgQty": 1,
-      "armyShare": 0.0514
+      "armyShare": 0.0519
     },
     "4000109": {
       "name": "Ruin Witch",
-      "usage": 0.1771,
-      "threeStarRate": 0.4233,
+      "usage": 0.1778,
+      "threeStarRate": 0.4226,
       "kind": "troop",
-      "avgQty": 2.06,
-      "armyShare": 0.0386
+      "avgQty": 2.07,
+      "armyShare": 0.0391
     },
     "4000110": {
       "name": "Root Rider",
-      "usage": 0.0011,
-      "threeStarRate": 0.2226,
+      "usage": 0.0009,
+      "threeStarRate": 0.2232,
       "kind": "troop",
-      "avgQty": 3.49,
+      "avgQty": 3.48,
       "armyShare": 0.0002
     },
     "4000123": {
       "name": "Druid",
-      "usage": 0.0707,
-      "threeStarRate": 0.4502,
+      "usage": 0.0719,
+      "threeStarRate": 0.4513,
       "kind": "troop",
-      "avgQty": 1.95,
+      "avgQty": 1.94,
       "armyShare": 0.0069
     },
     "4000132": {
       "name": "Thrower",
-      "usage": 0.0435,
-      "threeStarRate": 0.5009,
+      "usage": 0.045,
+      "threeStarRate": 0.5008,
       "kind": "troop",
       "avgQty": 8.21,
-      "armyShare": 0.0162
+      "armyShare": 0.0168
     },
     "4000135": {
       "name": "Troop Launcher",
-      "usage": 0.2899,
-      "threeStarRate": 0.4666,
+      "usage": 0.2946,
+      "threeStarRate": 0.4656,
       "kind": "siege"
     },
     "4000147": {
       "name": "Super Yeti",
-      "usage": 0.0524,
-      "threeStarRate": 0.3358,
+      "usage": 0.0508,
+      "threeStarRate": 0.3306,
       "kind": "superTroop",
-      "avgQty": 7.22,
-      "armyShare": 0.0382,
+      "avgQty": 7.26,
+      "armyShare": 0.0373,
       "baseId": 4000053
     },
     "4000150": {
       "name": "Furnace",
-      "usage": 0.0582,
-      "threeStarRate": 0.4626,
+      "usage": 0.0577,
+      "threeStarRate": 0.4683,
       "kind": "troop",
       "avgQty": 1.84,
       "armyShare": 0.0055
     },
     "4000177": {
       "name": "Meteor Golem",
-      "usage": 0.0002,
-      "threeStarRate": 0.2177,
+      "usage": 0.0001,
+      "threeStarRate": 0.1564,
       "kind": "troop",
-      "avgQty": 4.29,
+      "avgQty": 4.61,
       "armyShare": 0.0001
     },
     "4000188": {
       "name": "Sky Wagon",
-      "usage": 0.4969,
-      "threeStarRate": 0.5008,
+      "usage": 0.491,
+      "threeStarRate": 0.5022,
       "kind": "siege"
     },
     "4000195": {
       "name": "Barch Squad",
-      "usage": 0.2392,
-      "threeStarRate": 0.4984,
+      "usage": 0.2482,
+      "threeStarRate": 0.4991,
       "kind": "troop",
-      "avgQty": 3.01,
-      "armyShare": 0.0445
+      "avgQty": 2.97,
+      "armyShare": 0.0457
     },
     "4000196": {
       "name": "Giant Wizard Squad",
       "usage": 0,
-      "threeStarRate": 0.1901,
+      "threeStarRate": 0,
       "kind": "troop",
       "avgQty": 1,
       "armyShare": 0
     },
     "4000197": {
       "name": "Wall Breaker Squad",
-      "usage": 0.2667,
-      "threeStarRate": 0.4884,
+      "usage": 0.2785,
+      "threeStarRate": 0.4859,
       "kind": "troop",
-      "avgQty": 1.24,
-      "armyShare": 0.014
+      "avgQty": 1.26,
+      "armyShare": 0.0149
     },
     "4000198": {
       "name": "Minion Squad",
-      "usage": 0.0334,
-      "threeStarRate": 0.6119,
+      "usage": 0.0323,
+      "threeStarRate": 0.6184,
       "kind": "troop",
-      "avgQty": 1.28,
-      "armyShare": 0.0015
+      "avgQty": 1.27,
+      "armyShare": 0.0014
     },
     "4000199": {
       "name": "Balloon Squad",
-      "usage": 0.2766,
-      "threeStarRate": 0.5654,
+      "usage": 0.2746,
+      "threeStarRate": 0.5696,
       "kind": "troop",
-      "avgQty": 13.6,
-      "armyShare": 0.1721
+      "avgQty": 13.57,
+      "armyShare": 0.1705
     },
     "4000200": {
       "name": "Golem Witch Squad",
-      "usage": 0.3086,
-      "threeStarRate": 0.4406,
+      "usage": 0.3115,
+      "threeStarRate": 0.437,
       "kind": "troop",
       "avgQty": 1,
-      "armyShare": 0.0952
+      "armyShare": 0.0961
     },
     "4000201": {
       "name": "Hog Rider Squad",
-      "usage": 0.0232,
-      "threeStarRate": 0.5599,
+      "usage": 0.0239,
+      "threeStarRate": 0.5678,
       "kind": "troop",
-      "avgQty": 3.11,
-      "armyShare": 0.0099
+      "avgQty": 3.18,
+      "armyShare": 0.0104
     },
     "4000202": {
       "name": "Miner Squad",
       "usage": 0.0134,
-      "threeStarRate": 0.5845,
+      "threeStarRate": 0.5908,
       "kind": "troop",
       "avgQty": 2.14,
       "armyShare": 0.004
     },
     "4000203": {
       "name": "Healer Squad",
-      "usage": 0.5121,
-      "threeStarRate": 0.4594,
+      "usage": 0.5223,
+      "threeStarRate": 0.4557,
       "kind": "troop",
       "avgQty": 1,
-      "armyShare": 0.1933
+      "armyShare": 0.1968
     },
     "4000204": {
       "name": "P.E.K.K.A Titan Squad",
-      "usage": 0.4953,
-      "threeStarRate": 0.4576,
+      "usage": 0.5028,
+      "threeStarRate": 0.4535,
       "kind": "troop",
       "avgQty": 3.96
     },
     "4000205": {
       "name": "Dragons Squad",
-      "usage": 0.013,
-      "threeStarRate": 0.4772,
+      "usage": 0.0129,
+      "threeStarRate": 0.4712,
       "kind": "troop",
       "avgQty": 3.07,
-      "armyShare": 0.0097
+      "armyShare": 0.0096
     },
     "4000206": {
       "name": "Baby Dragon Squad",
-      "usage": 0.0085,
-      "threeStarRate": 0.5876,
+      "usage": 0.0081,
+      "threeStarRate": 0.5827,
       "kind": "troop",
-      "avgQty": 1.02
+      "avgQty": 1.01
     },
     "26000000": {
       "name": "Lightning Spell",
-      "usage": 0.0226,
-      "threeStarRate": 0.3777,
+      "usage": 0.023,
+      "threeStarRate": 0.3807,
       "kind": "spell",
-      "avgQty": 1.14,
+      "avgQty": 1.11,
       "armyShare": 0.0024
     },
     "26000001": {
       "name": "Healing Spell",
-      "usage": 0.0076,
-      "threeStarRate": 0.5773,
+      "usage": 0.0071,
+      "threeStarRate": 0.5813,
       "kind": "spell",
       "avgQty": 2.06,
-      "armyShare": 0.0029
+      "armyShare": 0.0027
     },
     "26000002": {
       "name": "Rage Spell",
-      "usage": 0.2436,
-      "threeStarRate": 0.446,
+      "usage": 0.2407,
+      "threeStarRate": 0.4472,
       "kind": "spell",
-      "avgQty": 1.42,
-      "armyShare": 0.064
+      "avgQty": 1.39,
+      "armyShare": 0.0621
     },
     "26000003": {
       "name": "Jump Spell",
-      "usage": 0.0012,
-      "threeStarRate": 0.4681,
+      "usage": 0.0013,
+      "threeStarRate": 0.5762,
       "kind": "spell",
       "avgQty": 1,
       "armyShare": 0.0002
     },
     "26000005": {
       "name": "Freeze Spell",
-      "usage": 0.8738,
-      "threeStarRate": 0.4759,
+      "usage": 0.8719,
+      "threeStarRate": 0.4761,
       "kind": "spell",
       "avgQty": 1.94,
-      "armyShare": 0.1581
+      "armyShare": 0.1576
     },
     "26000009": {
       "name": "Poison Spell",
-      "usage": 0.2632,
-      "threeStarRate": 0.5108,
+      "usage": 0.2637,
+      "threeStarRate": 0.5153,
       "kind": "spell",
       "avgQty": 1,
-      "armyShare": 0.0244
+      "armyShare": 0.0245
     },
     "26000010": {
       "name": "Earthquake Spell",
-      "usage": 0.2652,
-      "threeStarRate": 0.5125,
+      "usage": 0.2614,
+      "threeStarRate": 0.5175,
       "kind": "spell",
       "avgQty": 2.55,
-      "armyShare": 0.0632
+      "armyShare": 0.0622
     },
     "26000011": {
       "name": "Haste Spell",
-      "usage": 0.0789,
-      "threeStarRate": 0.5543,
+      "usage": 0.0795,
+      "threeStarRate": 0.5547,
       "kind": "spell",
       "avgQty": 2.08,
-      "armyShare": 0.015
+      "armyShare": 0.0152
     },
     "26000016": {
       "name": "Clone Spell",
       "usage": 0.0002,
-      "threeStarRate": 0.0366,
+      "threeStarRate": 0.0385,
       "kind": "spell",
-      "avgQty": 2.92,
-      "armyShare": 0.0002
+      "avgQty": 2.91,
+      "armyShare": 0.0001
     },
     "26000017": {
       "name": "Skeleton Spell",
-      "usage": 0.0793,
-      "threeStarRate": 0.5099,
+      "usage": 0.0785,
+      "threeStarRate": 0.5111,
       "kind": "spell",
       "avgQty": 1,
-      "armyShare": 0.0075
+      "armyShare": 0.0074
     },
     "26000035": {
       "name": "Invisibility Spell",
-      "usage": 0.3603,
-      "threeStarRate": 0.5189,
+      "usage": 0.3626,
+      "threeStarRate": 0.5208,
       "kind": "spell",
-      "avgQty": 3.58,
-      "armyShare": 0.1193
+      "avgQty": 3.59,
+      "armyShare": 0.1204
     },
     "26000053": {
       "name": "Recall Spell",
-      "usage": 0.0609,
-      "threeStarRate": 0.4703,
+      "usage": 0.0595,
+      "threeStarRate": 0.4629,
       "kind": "spell",
       "avgQty": 1,
-      "armyShare": 0.0112
+      "armyShare": 0.011
     },
     "26000070": {
       "name": "Overgrowth Spell",
-      "usage": 0.2525,
-      "threeStarRate": 0.505,
+      "usage": 0.2499,
+      "threeStarRate": 0.5082,
       "kind": "spell",
       "avgQty": 1.04,
-      "armyShare": 0.0483
+      "armyShare": 0.0478
     },
     "26000098": {
       "name": "Revive Spell",
-      "usage": 0.6193,
-      "threeStarRate": 0.4415,
+      "usage": 0.6253,
+      "threeStarRate": 0.4409,
       "kind": "spell",
-      "avgQty": 2.83,
-      "armyShare": 0.3285
+      "avgQty": 2.84,
+      "armyShare": 0.3328
     },
     "26000109": {
       "name": "Ice Block Spell",
-      "usage": 0.4531,
-      "threeStarRate": 0.4347,
+      "usage": 0.4518,
+      "threeStarRate": 0.4335,
       "kind": "spell",
-      "avgQty": 1.37,
-      "armyShare": 0.0583
+      "avgQty": 1.35,
+      "armyShare": 0.0573
     },
     "26000120": {
       "name": "Totem Spell",
-      "usage": 0.5859,
-      "threeStarRate": 0.4952,
+      "usage": 0.5807,
+      "threeStarRate": 0.497,
       "kind": "spell",
-      "avgQty": 1.76,
-      "armyShare": 0.0958
+      "avgQty": 1.77,
+      "armyShare": 0.0953
     },
     "26000123": {
       "name": "Angry Spell",
-      "usage": 0.0019,
-      "threeStarRate": 0.3769,
+      "usage": 0.002,
+      "threeStarRate": 0.3893,
       "kind": "spell",
       "avgQty": 1,
       "armyShare": 0.0002
     },
     "26000153": {
       "name": "Heroic Spell",
-      "usage": 0.0013,
-      "threeStarRate": 0.1589,
+      "usage": 0.0012,
+      "threeStarRate": 0.1516,
       "kind": "spell",
       "avgQty": 1.01,
       "armyShare": 0.0002
@@ -663,75 +672,69 @@
     },
     "73000001": {
       "name": "Mighty Yak",
-      "usage": 0.002,
-      "threeStarRate": 0.3948,
+      "usage": 0.0018,
+      "threeStarRate": 0.3865,
       "kind": "pet"
     },
     "73000002": {
       "name": "Electro Owl",
-      "usage": 0.0132,
-      "threeStarRate": 0.6367,
+      "usage": 0.012,
+      "threeStarRate": 0.6558,
       "kind": "pet"
     },
     "73000003": {
       "name": "Unicorn",
-      "usage": 0.0453,
-      "threeStarRate": 0.4485,
+      "usage": 0.043,
+      "threeStarRate": 0.4594,
       "kind": "pet"
     },
     "73000004": {
       "name": "Phoenix",
-      "usage": 0.9531,
-      "threeStarRate": 0.4747,
+      "usage": 0.9541,
+      "threeStarRate": 0.4746,
       "kind": "pet"
     },
     "73000007": {
       "name": "Poison Lizard",
-      "usage": 0.485,
-      "threeStarRate": 0.4306,
+      "usage": 0.4862,
+      "threeStarRate": 0.4297,
       "kind": "pet"
     },
     "73000008": {
       "name": "Diggy",
-      "usage": 0.5407,
-      "threeStarRate": 0.4487,
+      "usage": 0.5442,
+      "threeStarRate": 0.4465,
       "kind": "pet"
     },
     "73000009": {
       "name": "Frosty",
-      "usage": 0.7293,
-      "threeStarRate": 0.4524,
+      "usage": 0.7268,
+      "threeStarRate": 0.4521,
       "kind": "pet"
     },
     "73000010": {
       "name": "Spirit Fox",
-      "usage": 0.2371,
-      "threeStarRate": 0.4284,
+      "usage": 0.2397,
+      "threeStarRate": 0.432,
       "kind": "pet"
     },
     "73000011": {
       "name": "Angry Jelly",
-      "usage": 0.2885,
-      "threeStarRate": 0.5531,
+      "usage": 0.2918,
+      "threeStarRate": 0.5542,
       "kind": "pet"
     },
     "73000016": {
       "name": "Sneezy",
-      "usage": 0.3729,
-      "threeStarRate": 0.5258,
+      "usage": 0.3712,
+      "threeStarRate": 0.5281,
       "kind": "pet"
     },
     "73000017": {
       "name": "Greedy Raven",
-      "usage": 0.3307,
-      "threeStarRate": 0.5436,
+      "usage": 0.3263,
+      "threeStarRate": 0.547,
       "kind": "pet"
-    },
-    "90000001": {
-      "name": "Rage Vial",
-      "usage": 0,
-      "threeStarRate": 0,
-      "kind": "equipment"
     },
     "90000002": {
       "name": "Archer Puppet",
@@ -747,20 +750,20 @@
     },
     "90000004": {
       "name": "Eternal Tome",
-      "usage": 0.8382,
-      "threeStarRate": 0.4812,
+      "usage": 0.8356,
+      "threeStarRate": 0.4813,
       "kind": "equipment"
     },
     "90000005": {
       "name": "Life Gem",
-      "usage": 0.3027,
-      "threeStarRate": 0.5623,
+      "usage": 0.3017,
+      "threeStarRate": 0.5659,
       "kind": "equipment"
     },
     "90000006": {
       "name": "Seeking Shield",
-      "usage": 0.0791,
-      "threeStarRate": 0.5181,
+      "usage": 0.0788,
+      "threeStarRate": 0.5151,
       "kind": "equipment"
     },
     "90000007": {
@@ -771,44 +774,44 @@
     },
     "90000008": {
       "name": "Earthquake Boots",
-      "usage": 0.1403,
-      "threeStarRate": 0.4351,
+      "usage": 0.1376,
+      "threeStarRate": 0.4355,
       "kind": "equipment"
     },
     "90000009": {
       "name": "Hog Rider Puppet",
-      "usage": 0.0022,
-      "threeStarRate": 0.7308,
+      "usage": 0.0021,
+      "threeStarRate": 0.7233,
       "kind": "equipment"
     },
     "90000010": {
       "name": "Giant Gauntlet",
-      "usage": 0.0135,
-      "threeStarRate": 0.2416,
+      "usage": 0.0134,
+      "threeStarRate": 0.2328,
       "kind": "equipment"
     },
     "90000011": {
       "name": "Vampstache",
-      "usage": 0.0005,
-      "threeStarRate": 0.3399,
+      "usage": 0.0007,
+      "threeStarRate": 0.3193,
       "kind": "equipment"
     },
     "90000012": {
       "name": "Haste Vial",
-      "usage": 0.0043,
-      "threeStarRate": 0.4248,
+      "usage": 0.004,
+      "threeStarRate": 0.4094,
       "kind": "equipment"
     },
     "90000013": {
       "name": "Rocket Spear",
-      "usage": 0.0801,
-      "threeStarRate": 0.5149,
+      "usage": 0.0799,
+      "threeStarRate": 0.5126,
       "kind": "equipment"
     },
     "90000014": {
       "name": "Spiky Ball",
-      "usage": 0.108,
-      "threeStarRate": 0.393,
+      "usage": 0.1023,
+      "threeStarRate": 0.3906,
       "kind": "equipment"
     },
     "90000015": {
@@ -819,158 +822,158 @@
     },
     "90000016": {
       "name": "Monolith Arrow",
-      "usage": 0.1068,
-      "threeStarRate": 0.4979,
+      "usage": 0.1038,
+      "threeStarRate": 0.4932,
       "kind": "equipment"
     },
     "90000017": {
       "name": "Giant Arrow",
-      "usage": 0.2078,
-      "threeStarRate": 0.4644,
+      "usage": 0.2035,
+      "threeStarRate": 0.4704,
       "kind": "equipment"
     },
     "90000019": {
       "name": "Heroic Torch",
-      "usage": 0.6006,
-      "threeStarRate": 0.4322,
+      "usage": 0.6011,
+      "threeStarRate": 0.4307,
       "kind": "equipment"
     },
     "90000020": {
       "name": "Healer Puppet",
-      "usage": 0.011,
-      "threeStarRate": 0.3383,
+      "usage": 0.0106,
+      "threeStarRate": 0.3544,
       "kind": "equipment"
     },
     "90000022": {
       "name": "Fireball",
       "usage": 0.0585,
-      "threeStarRate": 0.4578,
+      "threeStarRate": 0.4615,
       "kind": "equipment"
     },
     "90000024": {
       "name": "Rage Gem",
-      "usage": 0.142,
-      "threeStarRate": 0.4435,
+      "usage": 0.1431,
+      "threeStarRate": 0.4425,
       "kind": "equipment"
     },
     "90000032": {
       "name": "Snake Bracelet",
-      "usage": 0.3981,
-      "threeStarRate": 0.4509,
+      "usage": 0.4037,
+      "threeStarRate": 0.4484,
       "kind": "equipment"
     },
     "90000034": {
       "name": "Healing Tome",
-      "usage": 0.0418,
-      "threeStarRate": 0.4783,
+      "usage": 0.042,
+      "threeStarRate": 0.4862,
       "kind": "equipment"
     },
     "90000035": {
       "name": "Dark Crown",
-      "usage": 0.1228,
-      "threeStarRate": 0.5541,
+      "usage": 0.1196,
+      "threeStarRate": 0.5516,
       "kind": "equipment"
     },
     "90000039": {
       "name": "Magic Mirror",
-      "usage": 0.4844,
-      "threeStarRate": 0.4363,
+      "usage": 0.4902,
+      "threeStarRate": 0.4345,
       "kind": "equipment"
     },
     "90000040": {
       "name": "Electro Boots",
-      "usage": 0.0273,
-      "threeStarRate": 0.5268,
+      "usage": 0.0274,
+      "threeStarRate": 0.5322,
       "kind": "equipment"
     },
     "90000041": {
       "name": "Lavaloon Puppet",
-      "usage": 0.0151,
-      "threeStarRate": 0.4894,
+      "usage": 0.0162,
+      "threeStarRate": 0.5086,
       "kind": "equipment"
     },
     "90000042": {
       "name": "Henchmen Puppet",
-      "usage": 0.0001,
+      "usage": 0,
       "threeStarRate": 0,
       "kind": "equipment"
     },
     "90000043": {
       "name": "Dark Orb",
-      "usage": 0.2565,
-      "threeStarRate": 0.5657,
+      "usage": 0.2529,
+      "threeStarRate": 0.5689,
       "kind": "equipment"
     },
     "90000048": {
       "name": "Action Figure",
-      "usage": 0.8038,
-      "threeStarRate": 0.4509,
+      "usage": 0.8015,
+      "threeStarRate": 0.4512,
       "kind": "equipment"
     },
     "90000049": {
       "name": "Meteor Staff",
-      "usage": 0.1483,
-      "threeStarRate": 0.5673,
+      "usage": 0.1471,
+      "threeStarRate": 0.5753,
       "kind": "equipment"
     },
     "90000050": {
       "name": "Frost Flake",
-      "usage": 0.0197,
-      "threeStarRate": 0.54,
+      "usage": 0.0202,
+      "threeStarRate": 0.5481,
       "kind": "equipment"
     },
     "90000051": {
       "name": "Stick Horse",
-      "usage": 0.258,
-      "threeStarRate": 0.5607,
+      "usage": 0.2651,
+      "threeStarRate": 0.5616,
       "kind": "equipment"
     },
     "90000052": {
       "name": "Fire Heart",
-      "usage": 0.0814,
-      "threeStarRate": 0.4122,
+      "usage": 0.0746,
+      "threeStarRate": 0.416,
       "kind": "equipment"
     },
     "90000053": {
       "name": "Rocket Backpack",
-      "usage": 0.1766,
-      "threeStarRate": 0.4984,
+      "usage": 0.1729,
+      "threeStarRate": 0.5059,
       "kind": "equipment"
     },
     "90000056": {
       "name": "Stun Blaster",
-      "usage": 0.0851,
-      "threeStarRate": 0.6011,
+      "usage": 0.0854,
+      "threeStarRate": 0.6099,
       "kind": "equipment"
     },
     "90000057": {
       "name": "Flame Blower",
-      "usage": 0.0188,
-      "threeStarRate": 0.4613,
+      "usage": 0.0189,
+      "threeStarRate": 0.4733,
       "kind": "equipment"
     },
     "90000059": {
       "name": "Electro Fangs",
-      "usage": 0.7236,
-      "threeStarRate": 0.4667,
+      "usage": 0.728,
+      "threeStarRate": 0.465,
       "kind": "equipment"
     },
     "90000060": {
       "name": "Revenge Deck",
-      "usage": 0.7739,
-      "threeStarRate": 0.4593,
+      "usage": 0.7766,
+      "threeStarRate": 0.4591,
       "kind": "equipment"
     },
     "90000061": {
       "name": "Portal Pendant",
-      "usage": 0.0145,
-      "threeStarRate": 0.4824,
+      "usage": 0.0138,
+      "threeStarRate": 0.4869,
       "kind": "equipment"
     },
     "90000063": {
       "name": "Unknown equipment 90000063",
-      "usage": 0.8507,
-      "threeStarRate": 0.4734,
+      "usage": 0.8615,
+      "threeStarRate": 0.473,
       "kind": "equipment"
     }
   }
